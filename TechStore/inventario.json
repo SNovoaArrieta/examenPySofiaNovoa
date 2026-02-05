@@ -1,0 +1,21 @@
+[
+ { "nombre" : "teclado Mecanico",
+    "precio" : 85.000,
+    "cantidad" : 12
+    
+
+ },
+ { "nombre" : "Mause",
+    "precio" : 45.000,
+    "cantidad" : 16
+
+ },
+  { 
+    "nombre" : "monitor",
+    "precio" : 30.000,
+    "cantidad" : 45
+
+  }
+
+]
+
